@@ -1,8 +1,9 @@
 ## Hi there 👋
 
-I am Daisuke, a Flutter Engineer based in Okinawa, Japan.
+I am Daisuke, a Mobile / Web Engineer based in Okinawa, Japan.
 Before becoming an engineer, I spent 8 years as a local government official.
-My engineering career started in 2021/12, and I am currently expanding my field into Web front-end and back-end development.
+My engineering career started in 2021/12. I mainly build mobile apps with Flutter, and also work on Web front-end, back-end and AWS.
+Recently I build tools quickly with AI-driven development using Claude Code.
 
 ## Resume
 
@@ -17,6 +18,16 @@ My engineering career started in 2021/12, and I am currently expanding my field 
 
 
 ## Portfolio
+
+### Personal projects (2026/12〜)
+
+Claude Code を使った AI 駆動開発で、自分の困りごとを解決する道具を作っています。
+
+| アプリ | 内容 | 技術 |
+|---|---|---|
+| allergy-log | アレルギー・花粉の症状を記録し、その時点の天気（気温・湿度・風・PM2.5・花粉）と並べて原因の当たりをつけるアプリ。Claude から MCP で話しかけて記録できる | Python / MCP / PostgreSQL / AWS（ECS Fargate・RDS・Cognito）/ Terraform |
+| [Mic Priority](https://github.com/dai10512/mic-priority) | Mac のメニューバー常駐アプリ。優先順位で既定のマイクを自動で切り替え、マイクごとの入力感度を記憶・復元する | Swift / Core Audio |
+| TetherKeeper | Mac のメニューバー常駐アプリ。Wi-Fi が切れたら iPhone のテザリングに自動でつなぎ直す | Swift / CoreWLAN |
 
 ### TrashOut (2022/6)
 
