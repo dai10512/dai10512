@@ -29,6 +29,12 @@ Claude Code を使った AI 駆動開発で、自分の困りごとを解決す�
 | [Mic Priority](https://github.com/dai10512/mic-priority) | Mac のメニューバー常駐アプリ。優先順位で既定のマイクを自動で切り替え、マイクごとの入力感度を記憶・復元する | Swift / Core Audio |
 | TetherKeeper | Mac のメニューバー常駐アプリ。Wi-Fi が切れたら iPhone のテザリングに自動でつなぎ直す | Swift / CoreWLAN |
 
+#### allergy-log の画面（デモ・作り物のデータ）
+
+症状（いちばん重いもの）と、朝7時の PM2.5・気温・湿度・風速・花粉を日ごとに並べて見られます。期間（今月・2週間・30日・90日）や症状で絞り込めます。
+
+![allergy-log demo](allergy-log-demo.gif)
+
 ### TrashOut (2022/6)
 
 収集ゴミ通知アプリ。曜日ごとにゴミの種類を登録すると、当日の収集ゴミを通知してくれます。
