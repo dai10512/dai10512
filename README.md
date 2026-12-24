@@ -8,7 +8,7 @@
 
 ### API・クラウド・生成 AI
 
-- **allergy-log**（コードは非公開）：アレルギーの症状と、その時の天気・PM2.5・花粉を並べて記録するアプリ。自作の MCP サーバーで、Claude との会話から記録と振り返りができる。技術：Python、PostgreSQL、MCP、AWS（ECS Fargate・RDS・Cognito・CloudFront）、Terraform
+- **[allergy-log](https://github.com/dai10512/allergy-log)**：アレルギーの症状と、その時の天気・PM2.5・花粉を並べて記録するアプリ。自作の MCP サーバーで、Claude との会話から記録と振り返りができる。技術：Python、PostgreSQL、MCP、AWS（ECS Fargate・RDS・Cognito・CloudFront）、Terraform
 - **[メモ検索・要約 API](https://github.com/dai10512/hono-my-app)**：意味の近いメモを探すベクトル検索と、AI が検索や要約の道具を選んで答えるチャットの学習用プロジェクト。技術：TypeScript、Hono、Supabase、Gemini、Cloudflare Workers
 - **フリロ**（試作・コードは非公開）：センサーの測定値を場所と時刻つきで記録し、管理画面で変化を見る業務システム。技術：Flutter、FastAPI、PostgreSQL、React、AWS CDK
 - **[Hunyuan3D-2 の Mac 移植版](https://github.com/dai10512/hunyuan3d-2-mac)**（非公式）：画像から 3D モデルを作る AI を、NVIDIA の GPU がない Apple シリコンの Mac で動くように修正。技術：Python、PyTorch（MPS）
@@ -22,8 +22,8 @@
 
 ### Mac のメニューバーアプリ
 
-- **NetKeeper**（コードは非公開）：iPhone のテザリングが切れたら自動でつなぎ直し、家の Wi-Fi が見えたら戻すアプリ。外出先や車の中でも開発を続けるために作成。技術：Swift、SwiftUI、CoreWLAN、Network
-- **WakeKeeper**（コードは非公開）：フタを閉じても Mac を眠らせないアプリ。熱が高いときや電池が減ったときは自動で止まる。技術：Swift、SwiftUI、IOKit
+- **[NetKeeper](https://github.com/dai10512/net-keeper)**：iPhone のテザリングが切れたら自動でつなぎ直し、家の Wi-Fi が見えたら戻すアプリ。外出先や車の中でも開発を続けるために作成。技術：Swift、SwiftUI、CoreWLAN、Network
+- **[WakeKeeper](https://github.com/dai10512/wake-keeper)**：フタを閉じても Mac を眠らせないアプリ。熱が高いときや電池が減ったときは自動で止まる。技術：Swift、SwiftUI、IOKit
 - **[Mic Priority](https://github.com/dai10512/mic-priority)**：決めた優先順位で既定のマイクを自動で切り替え、マイクごとの入力感度も元に戻すアプリ。技術：Swift、SwiftUI、Core Audio
 
 ## 資格
