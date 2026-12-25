@@ -17,6 +17,7 @@
 
 - **わんわんパーク**（[遊ぶ](https://wanwan-park.amplify.app/)・[コード](https://github.com/dai10512/wanwan-park)）：自分の犬と公園で遊ぶ、子ども向けの 3D ブラウザゲーム。main にマージするとテストのあとに自動で公開。技術：JavaScript、Three.js、GitHub Actions、AWS Amplify Hosting
 - **[クリニック診察シミュレーション](https://github.com/dai10512/clinic-simulation)**：受付から問診・診察・カルテ・答え合わせまでを一人称の 3D で体験する学習用ゲーム。患者と症例はすべて架空。技術：React、TypeScript、React Three Fiber、zod、Vitest
+- **クリニック診察シミュレーション 2**（[遊ぶ](https://k555owzp0m--clinic-simulation2.amplify.app/)・[コード](https://github.com/dai10512/clinic-simulation2)）：上の作り直し版。医師・看護師・医療事務の役割を選び、診察・予診・受付や会計などの場面を 3D のクリニックで体験する。main にマージするとテストのあとに自動で公開。症例と人物はすべて架空。技術：React、TypeScript、React Three Fiber、zustand、zod、GitHub Actions、AWS Amplify Hosting
 - **[3d-toys](https://github.com/dai10512/3d-toys)**：おもちゃの 3D モデルを Python のコードで組み立て、3D プリンター用とゲーム用のデータを同じコードから出力。技術：Python、trimesh、NumPy
 - **[合同会社Murikaboshi のホームページ](https://murikaboshi.com/)**：代表を務める会社のサイト。3D の景色を見ながら仕事の内容を読める（コードは非公開）。技術：Next.js、React、TypeScript、Three.js
 
