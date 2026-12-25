@@ -22,6 +22,8 @@
 
 ### Mac のメニューバーアプリ
 
+NetKeeper と WakeKeeper は2つで使うと、カバンや車の中に入れた Mac を、家・出先・CarPlay 中の車のどこでも「ネットにつながって、起きている」状態に保てる。iPhone から Claude（Duet）や Claude Code の Remote Control で話しかけ、その Mac に作業させている。インストール手順は各リポジトリの README にある。
+
 - **[NetKeeper](https://github.com/dai10512/net-keeper)**：iPhone のテザリングが切れたら自動でつなぎ直し、家の Wi-Fi が見えたら戻すアプリ。外出先や車の中でも開発を続けるために作成。技術：Swift、SwiftUI、CoreWLAN、Network
 - **[WakeKeeper](https://github.com/dai10512/wake-keeper)**：フタを閉じても Mac を眠らせないアプリ。熱が高いときや電池が減ったときは自動で止まる。技術：Swift、SwiftUI、IOKit
 - **[Mic Priority](https://github.com/dai10512/mic-priority)**：決めた優先順位で既定のマイクを自動で切り替え、マイクごとの入力感度も元に戻すアプリ。技術：Swift、SwiftUI、Core Audio
@@ -29,3 +31,5 @@
 ## 資格
 
 - [Meta Back-End Developer Certificate（Coursera）](https://coursera.org/share/11492afa48c800dabf531159d0f085d2)
+
+[exited with code 0]
