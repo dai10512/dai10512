@@ -89,7 +89,6 @@
 ### API・クラウド・生成 AI
 
 - **[メモ検索・要約 API](https://github.com/dai10512/hono-my-app)**：意味の近いメモを探すベクトル検索と、AI が検索や要約の道具を選んで答えるチャットの学習用プロジェクト。技術：TypeScript、Hono、Supabase、Gemini、Cloudflare Workers
-- **フリロ**（試作・コードは非公開）：センサーの測定値を場所と時刻つきで記録し、管理画面で変化を見る業務システム。技術：Flutter、FastAPI、PostgreSQL、React、AWS CDK
 - **[Hunyuan3D-2 の Mac 移植版](https://github.com/dai10512/hunyuan3d-2-mac)**（非公式）：画像から 3D モデルを作る AI を、NVIDIA の GPU がない Apple シリコンの Mac で動くように修正。技術：Python、PyTorch（MPS）
 
 ### Web・3D
