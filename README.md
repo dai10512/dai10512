@@ -103,4 +103,4 @@
 
 ## 資格
 
-- [Meta Back-End Developer Certificate（Coursera）](https://coursera.org/share/11492afa48c800dabf531159d0f085d2)
+- [Meta Back-End Developer Certificate（Coursera、全9コース修了）](https://coursera.org/share/11492afa48c800dabf531159d0f085d2)：Django・Python・MySQL での Web API 開発を学習
