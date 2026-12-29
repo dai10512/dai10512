@@ -8,12 +8,9 @@
 
 ## 代表作
 
-<table>
-<tr>
-<td width="50%"><a href="https://github.com/dai10512/allergy-log"><img src="https://raw.githubusercontent.com/dai10512/allergy-log/main/docs/architecture.png" alt="allergy-log の AWS 構成図。CloudFront から内部 ALB を通って Fargate の FastAPI に届き、RDS の PostgreSQL に記録する。ログインは Cognito、AI の答えは Bedrock"></a></td>
-<td valign="top">
-
 ### allergy-log
+
+[![allergy-log の AWS 構成図。CloudFront から内部 ALB を通って Fargate の FastAPI に届き、RDS の PostgreSQL に記録する。ログインは Cognito、AI の答えは Bedrock](https://raw.githubusercontent.com/dai10512/allergy-log/main/docs/architecture.png)](https://github.com/dai10512/allergy-log)
 
 **症状を話すだけで、その時の天気と一緒に残る記録アプリ**
 
@@ -25,13 +22,9 @@
 
 [使う](https://d27om6tbb5akgl.cloudfront.net/app)・[コードと説明](https://github.com/dai10512/allergy-log)
 
-</td>
-</tr>
-<tr>
-<td width="50%"><a href="https://github.com/dai10512/net-keeper"><img src="https://raw.githubusercontent.com/dai10512/net-keeper/main/docs/manga.png" alt="4コマの漫画。Mac をつけたままカバンに入れ、歩きながらや車の中から iPhone の Claude Duet に声で頼むと、カバンの中の Mac で Claude Code が作業を進める"></a></td>
-<td valign="top">
-
 ### NetKeeper ＋ WakeKeeper
+
+[![4コマの漫画。Mac をつけたままカバンに入れ、歩きながらや車の中から iPhone の Claude Duet に声で頼むと、カバンの中の Mac で Claude Code が作業を進める](https://raw.githubusercontent.com/dai10512/net-keeper/main/docs/manga.png)](https://github.com/dai10512/net-keeper)
 
 **カバンの Mac に、声で仕事を頼めるようにする2つの Mac アプリ**
 
@@ -44,13 +37,9 @@
 
 [NetKeeper](https://github.com/dai10512/net-keeper)・[WakeKeeper](https://github.com/dai10512/wake-keeper)
 
-</td>
-</tr>
-<tr>
-<td width="50%"><a href="https://clinic-simulation2.amplify.app/"><img src="https://raw.githubusercontent.com/dai10512/clinic-simulation2/main/docs/screenshots/doctor.png" alt="診察室の 3D 画面。医師の肩ごしに患者さんが見え、左に質問の選択肢が並ぶ"></a></td>
-<td valign="top">
-
 ### クリニック診察シミュレーション
+
+[![診察室の 3D 画面。医師の肩ごしに患者さんが見え、左に質問の選択肢が並ぶ](https://raw.githubusercontent.com/dai10512/clinic-simulation2/main/docs/screenshots/doctor.png)](https://clinic-simulation2.amplify.app/)
 
 **医師・看護師・医療事務の仕事を、ブラウザの 3D で体験する**
 
@@ -62,13 +51,9 @@
 
 [遊ぶ](https://clinic-simulation2.amplify.app/)・[コードと説明](https://github.com/dai10512/clinic-simulation2)
 
-</td>
-</tr>
-<tr>
-<td width="50%"><a href="https://murikaboshi.com/"><img src="https://raw.githubusercontent.com/dai10512/dai10512/main/murikaboshi.png" alt="合同会社Murikaboshi のトップ画面。山と海に囲まれた 3D の集落を見渡し、手前に会社名が重なる"></a></td>
-<td valign="top">
-
 ### 合同会社Murikaboshi のホームページ
+
+[![合同会社Murikaboshi のトップ画面。山と海に囲まれた 3D の集落を見渡し、手前に会社名が重なる](https://raw.githubusercontent.com/dai10512/dai10512/main/murikaboshi.png)](https://murikaboshi.com/)
 
 **3D の集落をめぐりながら、仕事の内容を読める会社のサイト**
 
@@ -79,10 +64,6 @@
 技術：Next.js、React、TypeScript、Three.js
 
 [見る](https://murikaboshi.com/)（コードは非公開）
-
-</td>
-</tr>
-</table>
 
 ## そのほかの個人開発
 
