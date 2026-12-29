@@ -2,6 +2,8 @@
 
 沖縄在住のソフトウェアエンジニアです。React / Next.js のフロントエンド、Python / FastAPI の API、生成 AI を使った機能、AWS の構築に携わっています。モバイルは Flutter の実務経験が約5年（2021年12月〜）あります。前職は地方自治体の職員です。
 
+これからは、フロントエンドでの 3D の描画に力を入れていきます。3D の空間で学ぶ・体験する Web を作りたいと考えています。
+
 個人開発では、自分が欲しいものを作っています。実装には Claude Code を使い、設計の判断と最終確認は自分で行っています。
 
 ## 代表作
@@ -62,6 +64,24 @@
 
 </td>
 </tr>
+<tr>
+<td width="50%"><a href="https://murikaboshi.com/"><img src="https://raw.githubusercontent.com/dai10512/dai10512/main/murikaboshi.png" alt="合同会社Murikaboshi のトップ画面。山と海に囲まれた 3D の集落を見渡し、手前に会社名が重なる"></a></td>
+<td valign="top">
+
+### 合同会社Murikaboshi のホームページ
+
+**3D の集落をめぐりながら、仕事の内容を読める会社のサイト**
+
+- 代表を務める会社のサイト。夜の集落の上を飛び、朝になると町の建物から実績を見られる
+- 地形・建物・海は Three.js のコードで組み立てている
+- Blender で作った 3D の取り入れにも取り組み中
+
+技術：Next.js、React、TypeScript、Three.js
+
+[見る](https://murikaboshi.com/)（コードは非公開）
+
+</td>
+</tr>
 </table>
 
 ## そのほかの個人開発
@@ -76,7 +96,6 @@
 
 - **わんわんパーク**（[遊ぶ](https://wanwan-park.amplify.app/)・[コード](https://github.com/dai10512/wanwan-park)）：自分の犬と公園で遊ぶ、子ども向けの 3D ブラウザゲーム。main にマージするとテストのあとに自動で公開。技術：JavaScript、Three.js、GitHub Actions、AWS Amplify Hosting
 - **[3d-toys](https://github.com/dai10512/3d-toys)**：おもちゃの 3D モデルを Python のコードで組み立て、3D プリンター用とゲーム用のデータを同じコードから出力。技術：Python、trimesh、NumPy
-- **[合同会社Murikaboshi のホームページ](https://murikaboshi.com/)**：代表を務める会社のサイト。3D の景色を見ながら仕事の内容を読める（コードは非公開）。技術：Next.js、React、TypeScript、Three.js
 
 ### Mac のアプリ
 
